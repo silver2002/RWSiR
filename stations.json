@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "name": "Radio Kaj",
+      "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream"
+    },
+    {
+      "name": "Radio Garešnica",
+      "url": "http://144.76.172.23:7043/;"
+    },
+    {
+      "name": "Super Radio",
+      "url": "http://mcp1.mydataknox.com:8010/stream"
+    },
+    {
+      "name": "Radio Daruvar",
+      "url": "https://mcp1.mydataknox.com:8020/live.mp3"
+    },
+    {
+      "name": "Quirinus",
+      "url": "http://s8.iqstreaming.com:8064/stream"
+    },
+    {
+      "name": "Alfa BBR",
+      "url": "https://ec2s.crolive.com.hr:2535/stream"
+    }
+  ]
+}
