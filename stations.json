@@ -3,7 +3,7 @@
   "stations": [
     {
       "name": "Radio Kaj",
-      "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream"
+      "url": "https://example.com/test.mp3"
     },
     {
       "name": "Radio Garešnica",
