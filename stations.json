@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 0.1,
   "stations": [
     {
       "name": "Radio Kaj",
@@ -7,7 +7,7 @@
       "logo": "logos/logo_radiokaj.png"
     },
     {
-      "name": "Radio Garešnica",
+      "name": "Krugoval Garešnica",
       "url": "http://144.76.172.23:7043/;",
       "logo": "logos/logo_krugovalgaresnica.png"
     },
@@ -35,6 +35,11 @@
       "name": "Radio Banovina",
       "url": "https://audio.radio-banovina.hr:9998/stream",
       "logo": "logos/logo_radiobanovina.png"
+    }
+    {
+      "name": "Otvoreni Radio",
+      "url": "https://stream.otvoreni.hr/stream48",
+      "logo": "logos/logo_otvoreniradio.png"
     }
   ]
 }
