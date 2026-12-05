@@ -1,29 +1,40 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "name": "Radio Kaj",
-      "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream"
+      "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream",
+      "logo": "logos/logo_radiokaj.png"
     },
     {
       "name": "Radio Garešnica",
-      "url": "http://144.76.172.23:7043/;"
+      "url": "http://144.76.172.23:7043/;",
+      "logo": "logos/logo_krugovalg aresnica.png"
     },
     {
       "name": "Super Radio",
-      "url": "http://mcp1.mydataknox.com:8010/stream"
+      "url": "http://mcp1.mydataknox.com:8010/stream",
+      "logo": "logos/logo_superradio.png"
     },
     {
       "name": "Radio Daruvar",
-      "url": "https://mcp1.mydataknox.com:8020/live.mp3"
+      "url": "https://mcp1.mydataknox.com:8020/live.mp3",
+      "logo": "logos/logo_radiodar uvar.png"
     },
     {
       "name": "Quirinus",
-      "url": "http://s8.iqstreaming.com:8064/stream"
+      "url": "http://s8.iqstreaming.com:8064/stream",
+      "logo": ""
     },
     {
       "name": "Alfa BBR",
-      "url": "https://ec2s.crolive.com.hr:2535/stream"
+      "url": "https://ec2s.crolive.com.hr:2535/stream",
+      "logo": ""
+    },
+    {
+      "name": "Radio Banovina",
+      "url": "https://audio.radio-banovina.hr:9998/stream",
+      "logo": "logos/logo_radiobanovina.png"
     }
   ]
 }
