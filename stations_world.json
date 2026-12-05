@@ -1,27 +1,32 @@
 {
-  "version": 0.1,
+  "version": 0.2,
   "stations": [
     {
+      "id": "world_left_coast_70s",
       "name": "Left Coast 70s",
       "url": "https://ice5.somafm.com/seventies-128-mp3",
       "logo": ""
     },
     {
+      "id": "world_seven_inch_soul",
       "name": "Seven Inch Soul",
       "url": "https://ice.somafm.com/7soul",
       "logo": ""
     },
     {
+      "id": "world_boot_liquor",
       "name": "Boot Liquor",
       "url": "https://ice.somafm.com/bootliquor",
       "logo": ""
     },
     {
+      "id": "world_underground_80s",
       "name": "Underground 80s",
       "url": "https://ice.somafm.com/u80s",
       "logo": ""
     },
     {
+      "id": "world_sonic_universe",
       "name": "Sonic Universe",
       "url": "https://ice.somafm.com/sonicuniverse",
       "logo": ""
