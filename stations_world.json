@@ -1,1 +1,30 @@
-
+{
+  "version": 0.1,
+  "stations": [
+    {
+      "name": "Left Coast 70s",
+      "url": "https://ice5.somafm.com/seventies-128-mp3",
+      "logo": ""
+    },
+    {
+      "name": "Seven Inch Soul",
+      "url": "https://ice.somafm.com/7soul",
+      "logo": ""
+    },
+    {
+      "name": "Boot Liquor",
+      "url": "https://ice.somafm.com/bootliquor",
+      "logo": ""
+    },
+    {
+      "name": "Underground 80s",
+      "url": "https://ice.somafm.com/u80s",
+      "logo": ""
+    },
+    {
+      "name": "Sonic Universe",
+      "url": "https://ice.somafm.com/sonicuniverse",
+      "logo": ""
+    }
+  ]
+}
