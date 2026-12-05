@@ -1,42 +1,50 @@
 {
-  "version": 0.1,
+  "version": 0.2,
   "stations": [
     {
+      "id": "cro_radio_kaj",
       "name": "Radio Kaj",
       "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream",
       "logo": "logos/logo_radiokaj.png"
     },
     {
+      "id": "cro_radio_garesnica",
       "name": "Krugoval Garešnica",
       "url": "http://144.76.172.23:7043/;",
       "logo": "logos/logo_krugovalgaresnica.png"
     },
     {
+      "id": "cro_super_radio",
       "name": "Super Radio",
       "url": "http://mcp1.mydataknox.com:8010/stream",
       "logo": "logos/logo_superradio.png"
     },
     {
+      "id": "cro_radio_daruvar",
       "name": "Radio Daruvar",
       "url": "https://mcp1.mydataknox.com:8020/live.mp3",
       "logo": "logos/logo_radiodaruvar.png"
     },
     {
+      "id": "cro_radio_quirinus",
       "name": "Quirinus",
       "url": "http://s8.iqstreaming.com:8064/stream",
       "logo": ""
     },
     {
+      "id": "cro_alfa_bbr",
       "name": "Alfa BBR",
       "url": "https://ec2s.crolive.com.hr:2535/stream",
       "logo": ""
     },
     {
+      "id": "cro_radio_banovina",
       "name": "Radio Banovina",
       "url": "https://audio.radio-banovina.hr:9998/stream",
       "logo": "logos/logo_radiobanovina.png"
     },
     {
+      "id": "cro_otvoreni_radio",
       "name": "Otvoreni Radio",
       "url": "https://stream.otvoreni.hr/stream48",
       "logo": "logos/logo_otvoreniradio.png"
