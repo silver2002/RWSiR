@@ -1,5 +1,5 @@
 {
-  "version": 0.2,
+  "version": 0.1,
   "stations": [
     {
       "id": "cro_radio_kaj",
@@ -48,6 +48,12 @@
       "name": "Otvoreni Radio",
       "url": "https://stream.otvoreni.hr/stream48",
       "logo": "logos/logo_otvoreniradio.png"
+    },
+    {
+      "id": "cro_happy_fm",
+      "name": "Happy FM",
+      "url": "http://c5.hostingcentar.com:9543/stream",
+      "logo": "logos/logo_happyfm.png"
     }
   ]
 }
