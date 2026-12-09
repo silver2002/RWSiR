@@ -1,5 +1,5 @@
 {
-  "version": 0.3,
+  "version": 0.1,
   "stations": [
     {
       "id": "CRO_001",
@@ -144,6 +144,22 @@
       "genre": "Zabavna, 70's, 80's",
       "url": "https://s8.ssl-stream.com/prolaznik",
       "logo": "logos/cro_018.png"
+    },
+    {
+      "id": "CRO_019",
+      "name": "Radio Lucky",
+      "city": "Osijek",
+      "genre": "Mix",
+      "url": "https://cmr-hosting.com:7017/;/;*.mp3",
+      "logo": "logos/cro_019.png"
+    },
+    {
+      "id": "CRO_020",
+      "name": "Club Music Radio",
+      "city": "Osijek",
+      "genre": "Narodna, Folk",
+      "url": "https://cmr-hosting.com:7001/;stream/1/;*.mp3",
+      "logo": "logos/cro_020.png"
     }
   ]
 }
