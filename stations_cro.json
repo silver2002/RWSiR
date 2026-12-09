@@ -1,59 +1,149 @@
 {
-  "version": 0.1,
+  "version": 0.3,
   "stations": [
     {
-      "id": "cro_radio_kaj",
+      "id": "CRO_001",
       "name": "Radio Kaj",
+      "city": "Krapina",
+      "genre": "Zabavna, Mix, 60's",
       "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream",
-      "logo": "logos/logo_radiokaj.png"
+      "logo": "logos/cro_001.png"
     },
     {
-      "id": "cro_radio_garesnica",
+      "id": "CRO_002",
       "name": "Krugoval Garešnica",
+      "city": "Garešnica",
+      "genre": "Mix",
       "url": "http://144.76.172.23:7043/;",
-      "logo": "logos/logo_krugovalgaresnica.png"
+      "logo": "logos/cro_002.png"
     },
     {
-      "id": "cro_super_radio",
+      "id": "CRO_003",
       "name": "Super Radio",
+      "city": "Bjelovar",
+      "genre": "Pop, Folk, Zabavna",
       "url": "http://mcp1.mydataknox.com:8010/stream",
-      "logo": "logos/logo_superradio.png"
+      "logo": "logos/cro_003.png"
     },
     {
-      "id": "cro_radio_daruvar",
+      "id": "CRO_004",
       "name": "Radio Daruvar",
+      "city": "Daruvar",
+      "genre": "Zabavna, Rock",
       "url": "https://mcp1.mydataknox.com:8020/live.mp3",
-      "logo": "logos/logo_radiodaruvar.png"
+      "logo": "logos/cro_004.png"
     },
     {
-      "id": "cro_radio_quirinus",
+      "id": "CRO_005",
       "name": "Quirinus",
+      "city": "Sisak",
+      "genre": "Mix",
       "url": "http://s8.iqstreaming.com:8064/stream",
-      "logo": ""
+      "logo": "logos/cro_005.png"
     },
     {
-      "id": "cro_alfa_bbr",
-      "name": "Alfa BBR",
+      "id": "CRO_006",
+      "name": "Alfa Radio",
+      "city": "Bjelovar",
+      "genre": "Zabavna, Mix",
       "url": "https://ec2s.crolive.com.hr:2535/stream",
-      "logo": ""
+      "logo": "logos/cro_006.png"
     },
     {
-      "id": "cro_radio_banovina",
+      "id": "CRO_007",
       "name": "Radio Banovina",
+      "city": "Glina",
+      "genre": "Narodna, Izvorna, 60's",
       "url": "https://audio.radio-banovina.hr:9998/stream",
-      "logo": "logos/logo_radiobanovina.png"
+      "logo": "logos/cro_007.png"
     },
     {
-      "id": "cro_otvoreni_radio",
+      "id": "CRO_008",
       "name": "Otvoreni Radio",
+      "city": "Zagreb",
+      "genre": "Pop, Rock",
       "url": "https://stream.otvoreni.hr/stream48",
-      "logo": "logos/logo_otvoreniradio.png"
+      "logo": "logos/cro_008.png"
     },
     {
-      "id": "cro_happy_fm",
+      "id": "CRO_009",
       "name": "Happy FM",
+      "city": "Velika Gorica",
+      "genre": "Pop, Rock",
       "url": "http://c5.hostingcentar.com:9543/stream",
-      "logo": "logos/logo_happyfm.png"
+      "logo": "logos/cro_009.png"
+    },
+    {
+      "id": "CRO_010",
+      "name": "Antena Zagreb",
+      "city": "Zagreb",
+      "genre": "Pop, Rock, Mix",
+      "url": "https://audio.social3.hr/listen/antena_aac/stream",
+      "logo": "logos/cro_010.png"
+    },
+    {
+      "id": "CRO_011",
+      "name": "Radio Moslavina",
+      "city": "Kutina",
+      "genre": "Pop, Rock",
+      "url": "https://s8.iqstreaming.com:2020/stream/rmoslavina/stream",
+      "logo": "logos/cro_011.png"
+    },
+    {
+      "id": "CRO_012",
+      "name": "Radio Jaska",
+      "city": "Jastrebarsko",
+      "genre": "Pop",
+      "url": "https://uk1.streamingpulse.com/ssl/RadioJaska",
+      "logo": "logos/cro_012.png"
+    },
+    {
+      "id": "CRO_013",
+      "name": "Hrvatski radio Frankfurt",
+      "city": "Frankfurt",
+      "genre": "Pop, Mix",
+      "url": "https://a9.asurahosting.com:7110/radio.mp3",
+      "logo": "logos/cro_013.png"
+    },
+    {
+      "id": "CRO_014",
+      "name": "Bravo Live",
+      "city": "Zagreb",
+      "genre": "Zabavna, Rock",
+      "url": "https://relay1.social3.hr/radio/8310/radio.mp3?&_ic2=1?6173",
+      "logo": "logos/cro_014.png"
+    },
+    {
+      "id": "CRO_015",
+      "name": "Radio Max",
+      "city": "Varaždin",
+      "genre": "Mix, 60's, Zabavna",
+      "url": "https://azuracast.novi-net.net/listen/radiomax/radiomax.aac",
+      "logo": "logos/cro_015.png"
+    },
+    {
+      "id": "CRO_016",
+      "name": "Radio Dalmacija",
+      "city": "Split",
+      "genre": "Zabavna, Rock",
+      "url": "https://shoutcast.pondi.hr:9000/;stream/1",
+      "logo": "logos/cro_016.png"
+    },
+    {
+      "id": "CRO_017",
+      "name": "Super Narodni",
+      "city": "Bjelovar",
+      "genre": "Narodna",
+      "url": "https://mcp1.mydataknox.com:8014/stream",
+      "logo": "logos/cro_017.png"
+    },
+    {
+      "id": "CRO_018",
+      "name": "Radio Prolaznik",
+      "city": "Lepoglava",
+      "genre": "Zabavna, 70's, 80's",
+      "url": "https://s8.ssl-stream.com/prolaznik",
+      "logo": "logos/cro_018.png"
     }
   ]
 }
