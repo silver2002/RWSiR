@@ -34,8 +34,10 @@
     {
       "id": "world_001",
       "name": "Outlaw Nation",
+      "city": "Myrtle Beach, SC",
+      "genre": "Country Rock, Blues",
       "url": "https://ice24.securenetsystems.net/OUTLAW",
-      "logo": ""
+      "logo": "logos/usa_001.png"
     }
   ]
 }
