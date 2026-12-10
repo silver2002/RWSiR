@@ -142,7 +142,7 @@
       "name": "Radio Prolaznik",
       "city": "Lepoglava",
       "genre": "Zabavna, 70's, 80's",
-      "url": "https://s8.ssl-stream.com/prolaznik",
+      "url": "http://s8.ssl-stream.com:1190/stream",
       "logo": "logos/cro_018.png"
     },
     {
