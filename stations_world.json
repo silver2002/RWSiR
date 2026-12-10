@@ -30,6 +30,12 @@
       "name": "Sonic Universe",
       "url": "https://ice.somafm.com/sonicuniverse",
       "logo": ""
+    },
+    {
+      "id": "world_001",
+      "name": "Outlaw Nation",
+      "url": "https://ice24.securenetsystems.net/OUTLAW",
+      "logo": ""
     }
   ]
 }
